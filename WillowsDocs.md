@@ -18,6 +18,7 @@ If you have questions about the backend, I can be reached at willow.ch@protonmai
 	- [Testing & Linting](#testing--linting)
 	- [Legacy endpoints](#legacy-endpoints)
 	- [Platform support](#platform-support)
+	- [ICal output](#ical-output)
 
 ## Prevent redirection to the user's default page
 
@@ -102,3 +103,7 @@ For a quick-and-dirty port of software built around the original ETHSBell, chang
 ## Platform support
 
 Running this software on Windows isn't likely to work unless you wrap it in WSL. Blame MS for using backslashes instead of slashes as a path separator, contrary to every other operating system. None of the developers working on this software at the time of writing actually run Windows, so other bugs might even affect WSL.
+
+## ICal output
+
+ETHSBell can output an ICalendar file containing recurring events for every period of every day. This was a poorly planned feature, and can crash some client programs, but it was left in there for historical reasons. You probably shouldn't use it, but if you're interested you can query `/api/v1/ical?backward=10&forward=10`.
