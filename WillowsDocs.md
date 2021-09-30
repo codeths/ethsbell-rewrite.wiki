@@ -19,6 +19,7 @@ If you have questions about the backend, I can be reached at willow.ch@protonmai
 	- [Legacy endpoints](#legacy-endpoints)
 	- [Platform support](#platform-support)
 	- [ICal output](#ical-output)
+	- [Bring-your-own-dark-mode](#bring-your-own-dark-mode)
 
 ## Prevent redirection to the user's default page
 
@@ -107,3 +108,9 @@ Running this software on Windows isn't likely to work unless you wrap it in WSL.
 ## ICal output
 
 ETHSBell can output an ICalendar file containing recurring events for every period of every day. This was a poorly planned feature, and can crash some client programs, but it was left in there for historical reasons. You probably shouldn't use it, but if you're interested you can query `/api/v1/ical?backward=10&forward=10`.
+
+## Bring-your-own-dark-mode
+
+Out-of-the-box, we don't provide a dark mode, but the theming configuration can be used to build your own, or you can use Dark Reader in Static mode.
+
+The "schedule" page is a bit broken even in light mode, but it's quite hard on the eyes when attempting to force it to use dark mode. If you're using Dark Reader, you should disable it for that page.
